@@ -219,15 +219,9 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-47624196667",
-  "generated_at": "2026-12-06T07:46:21+00:00",
+  "version": "direct-47646658174",
+  "generated_at": "2026-12-06T12:03:06+00:00",
   "generated_by": "tvbox-harvest",
-  "_skipped": [
-    {
-      "key": "lxyy-4k60",
-      "reason": "no_api"
-    }
-  ],
   "_carried_over": [
     "dbzy",
     "mtzy",
