@@ -219,9 +219,15 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-47646658174",
-  "generated_at": "2026-12-06T12:03:06+00:00",
+  "version": "direct-47698838249",
+  "generated_at": "2026-12-06T20:42:00+00:00",
   "generated_by": "tvbox-harvest",
+  "_skipped": [
+    {
+      "key": "lxyy-4k60",
+      "reason": "no_api"
+    }
+  ],
   "_carried_over": [
     "dbzy",
     "mtzy",
