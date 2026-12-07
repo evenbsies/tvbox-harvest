@@ -216,6 +216,17 @@
     {
       "name": "洛雪4K",
       "type": 1,
+      "url": "https://tv.lxyy.club/json-player.php?route=official_mxc8lzvc&url=",
+      "ext": {
+        "player_codes": [
+          "youku"
+        ],
+        "official_only": true
+      }
+    },
+    {
+      "name": "洛雪4K",
+      "type": 1,
       "url": "https://tv.lxyy.club/json-player.php?route=official_musbpyqz&url=",
       "ext": {
         "player_codes": [
@@ -249,8 +260,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-47698838249",
-  "generated_at": "2026-12-06T20:42:00+00:00",
+  "version": "gateway-47780168972",
+  "generated_at": "2026-12-07T08:31:31+00:00",
   "generated_by": "tvbox-harvest",
   "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
