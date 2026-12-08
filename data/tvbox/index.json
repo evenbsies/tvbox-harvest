@@ -230,13 +230,13 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-47831805974",
-  "generated_at": "2026-12-07T13:40:14+00:00",
+  "version": "direct-47968826838",
+  "generated_at": "2026-12-08T02:18:25+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
-      "key": "zhuiying",
-      "reason": "tier4_needs_bridge"
+      "key": "lxyy-4k60",
+      "reason": "no_api"
     }
   ],
   "_carried_over": [
