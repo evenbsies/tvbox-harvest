@@ -195,20 +195,6 @@
       }
     },
     {
-      "name": "洛雪4K",
-      "type": 1,
-      "url": "https://tv.lxyy.club/json-player.php?route=official_musbpyqz&url=",
-      "ext": {
-        "player_codes": [
-          "qq",
-          "bilibili",
-          "rrmj",
-          "hmdj"
-        ],
-        "official_only": true
-      }
-    },
-    {
       "name": "无名4K",
       "type": 1,
       "url": "https://tv.lxyy.club/json-player.php?route=official_mx0bc9vn&url=",
@@ -230,8 +216,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-48860631715",
-  "generated_at": "2026-12-11T19:46:03+00:00",
+  "version": "direct-48959113548",
+  "generated_at": "2026-12-12T09:45:51+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
