@@ -203,7 +203,8 @@
           "qq",
           "bilibili",
           "rrmj",
-          "hmdj"
+          "hmdj",
+          "fy-sh4k"
         ],
         "official_only": true
       }
@@ -238,9 +239,15 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-50062071867",
-  "generated_at": "2026-12-17T13:22:03+00:00",
+  "version": "direct-50169907299",
+  "generated_at": "2026-12-17T22:15:34+00:00",
   "generated_by": "tvbox-harvest",
+  "_skipped": [
+    {
+      "key": "lxyy-4k60",
+      "reason": "no_api"
+    }
+  ],
   "_carried_over": [
     "dbzy",
     "mtzy",

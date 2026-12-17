@@ -233,7 +233,8 @@
           "qq",
           "bilibili",
           "rrmj",
-          "hmdj"
+          "hmdj",
+          "fy-sh4k"
         ],
         "official_only": true
       }
@@ -268,12 +269,12 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-50062071867",
-  "generated_at": "2026-12-17T13:22:03+00:00",
+  "version": "gateway-50169907299",
+  "generated_at": "2026-12-17T22:15:34+00:00",
   "generated_by": "tvbox-harvest",
+  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
-    "lxyy-4k60",
     "mtzy",
     "p2100",
     "zhuiying"
