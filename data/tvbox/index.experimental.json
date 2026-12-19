@@ -223,21 +223,11 @@
           "bilibili",
           "rrmj",
           "hmdj",
-          "fy-sh4k"
-        ],
-        "official_only": true
-      }
-    },
-    {
-      "name": "无名4K",
-      "type": 1,
-      "url": "https://tv.lxyy.club/json-player.php?route=official_mx0bc9vn&url=",
-      "ext": {
-        "player_codes": [
-          "qq",
-          "bilibili",
-          "rrmj",
-          "hmdj"
+          "fy-sh4k",
+          "qiyi",
+          "iqiyi",
+          "youku",
+          "mgtv"
         ],
         "official_only": true
       }
@@ -258,8 +248,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "experimental-50469773416",
-  "generated_at": "2026-12-19T09:21:58+00:00",
+  "version": "experimental-50486849319",
+  "generated_at": "2026-12-19T12:27:12+00:00",
   "generated_by": "tvbox-harvest",
   "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
