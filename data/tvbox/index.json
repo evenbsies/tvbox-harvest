@@ -218,8 +218,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-50486849319",
-  "generated_at": "2026-12-19T12:27:12+00:00",
+  "version": "direct-50541670052",
+  "generated_at": "2026-12-19T21:30:13+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -230,7 +230,6 @@
   "_carried_over": [
     "dbzy",
     "mtzy",
-    "p2100",
-    "zuida"
+    "p2100"
   ]
 }
