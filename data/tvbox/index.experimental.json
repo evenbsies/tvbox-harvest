@@ -31,6 +31,21 @@
       }
     },
     {
+      "key": "ffzy-tv",
+      "name": "无尽",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "style": {
+        "type": "rect",
+        "ratio": 1.4
+      }
+    },
+    {
       "key": "guangsu",
       "name": "光速资源",
       "type": 1,
@@ -239,20 +254,6 @@
       "ext": {
         "official_only": true
       }
-    },
-    {
-      "name": "无名4K",
-      "type": 1,
-      "url": "https://tv.lxyy.club/json-player.php?route=official_mx0bc9vn&url=",
-      "ext": {
-        "player_codes": [
-          "qq",
-          "bilibili",
-          "rrmj",
-          "hmdj"
-        ],
-        "official_only": true
-      }
     }
   ],
   "flags": [],
@@ -262,14 +263,23 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "experimental-51738084439",
-  "generated_at": "2026-12-25T06:20:31+00:00",
+  "version": "experimental-51758835611",
+  "generated_at": "2026-12-25T08:58:23+00:00",
   "generated_by": "tvbox-harvest",
-  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
+    "ffzy",
+    "guangsu",
+    "jinyingzy",
+    "jszy",
+    "lxyy-4k60",
+    "lzizy",
     "mtzy",
     "p2100",
-    "zhuiying"
+    "subozy",
+    "tyyszy",
+    "validation-lziapi",
+    "zhuiying",
+    "zuida"
   ]
 }

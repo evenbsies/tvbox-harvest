@@ -1,7 +1,7 @@
 key: ffzy-tv
 name: 无尽
 base_url: http://ffzy.tv
-adapter: auto
+adapter: maccms_v10
 enabled: true
 compliance:
   policy: block_adult
@@ -29,7 +29,44 @@ tvbox: {}
 detect:
   version: 1
   stale: false
-  evidence: {}
+  evidence:
+    stages:
+      - stage: preflight
+        status: 200
+        server: nginx
+        robots_status: 200
+        go_default_404: false
+      - stage: tier1_match
+        path: /api.php/provide/vod/
+        trailing_slash: true
+        total: 99832
+        class_entries: 31
+        sample_id: '101107'
+        detail_verified: true
+    notes: []
+    facts:
+      server: nginx
+      html_bytes: 26931
+      is_html: true
+      maccms_markers:
+        - maccms
+      detail_link_clusters:
+        - pattern: /index.php/vod/detail/id/{slug}.html
+          count: 100
+        - pattern: /index.php/vod/type/id/{slug}.html
+          count: 31
+        - pattern: /index.php/index/index/page/{slug}.html
+          count: 8
+        - pattern: /help
+          count: 1
+        - pattern: /index.php/gbook/{slug}.html
+          count: 1
+        - pattern: /ffzy_tv
+          count: 1
+  checked_at: '2026-12-25T08:57:19+00:00'
+  result: maccms_v10
+  tier: 1
+  status: ok
 fields: {}
 selectors: {}
 browser: {}
