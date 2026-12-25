@@ -37,7 +37,7 @@
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -247,8 +247,8 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "direct-51771827718",
-  "generated_at": "2026-12-25T10:45:01+00:00",
+  "version": "direct-51796704096",
+  "generated_at": "2026-12-25T14:08:38+00:00",
   "generated_by": "tvbox-harvest",
   "_skipped": [
     {
@@ -258,6 +258,7 @@
   ],
   "_carried_over": [
     "dbzy",
+    "ffzy-tv",
     "mtzy",
     "p2100"
   ]
