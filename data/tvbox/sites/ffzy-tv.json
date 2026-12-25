@@ -7,7 +7,7 @@
       "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
+      "filterable": 1,
       "changeable": 1,
       "playerType": 2,
       "style": {
@@ -25,7 +25,7 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "site-2026-12-25T14:08:09+00:00",
-  "generated_at": "2026-12-25T14:08:09+00:00",
+  "version": "site-51861080050",
+  "generated_at": "2026-12-25T23:05:18+00:00",
   "generated_by": "tvbox-harvest"
 }
