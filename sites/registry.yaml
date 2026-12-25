@@ -275,3 +275,14 @@ sites:
     vods: 0
     lines: 0
     filtered: 0
+- key: ffzy-tv
+  name: 无尽
+  base_url: http://ffzy.tv
+  adapter: auto
+  tier: 0
+  enabled: true
+  origin:
+    type: issue
+    issue: 3
+    at: '2026-12-25T08:56:17+00:00'
+  last_run: {}
