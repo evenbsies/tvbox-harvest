@@ -254,6 +254,20 @@
       "ext": {
         "official_only": true
       }
+    },
+    {
+      "name": "无名4K",
+      "type": 1,
+      "url": "https://tv.lxyy.club/json-player.php?route=official_mx0bc9vn&url=",
+      "ext": {
+        "player_codes": [
+          "qq",
+          "bilibili",
+          "rrmj",
+          "hmdj"
+        ],
+        "official_only": true
+      }
     }
   ],
   "flags": [],
@@ -263,23 +277,14 @@
   "wallpaper": "",
   "ua": "",
   "requestHeader": {},
-  "version": "gateway-51758835611",
-  "generated_at": "2026-12-25T08:58:23+00:00",
+  "version": "gateway-51771827718",
+  "generated_at": "2026-12-25T10:45:01+00:00",
   "generated_by": "tvbox-harvest",
+  "gateway": "https://tvbox.myeven.ccwu.cc",
   "_carried_over": [
     "dbzy",
-    "ffzy",
-    "guangsu",
-    "jinyingzy",
-    "jszy",
-    "lxyy-4k60",
-    "lzizy",
     "mtzy",
     "p2100",
-    "subozy",
-    "tyyszy",
-    "validation-lziapi",
-    "zhuiying",
-    "zuida"
+    "zhuiying"
   ]
 }
